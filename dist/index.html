@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#a8e6cf">
+  <meta name="description" content="KosMate, teman anak kos di Malang. Temukan kebutuhan, simpan pilihan, dan coba alur layanan dalam satu aplikasi.">
+  <title>KosMate — Teman hidup ngekos</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="views.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Langsung ke konten</a>
+  <header class="app-header" id="app-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" href="#home" aria-label="KosMate beranda"><span data-icon="home"></span>KosMate<span class="brand-dot">.</span></a>
+        <button class="area-button" data-action="location"><span data-icon="pin"></span><span><small>Area kosmu</small><strong id="header-area">Lowokwaru, Malang</strong></span><span data-icon="chevron-down"></span></button>
+        <div class="header-shortcuts"><a href="#favorites" aria-label="Favorit" class="icon-button"><span data-icon="heart"></span></a><a href="#profile" aria-label="Buka profil" class="profile-avatar" id="profile-avatar"><span data-icon="user"></span></a></div>
+      </div>
+      <div class="header-search-row">
+        <form id="search-form" class="search-form" role="search"><label class="sr-only" for="search-input">Cari kebutuhan anak kos</label><input id="search-input" type="search" placeholder="Lagi butuh apa hari ini?" autocomplete="off"><button id="search-clear" type="button" aria-label="Hapus pencarian" hidden><span data-icon="close"></span></button><button type="submit" aria-label="Cari"><span data-icon="search"></span></button></form>
+        <button class="filter-button" data-action="filters" aria-label="Atur filter"><span data-icon="sliders"></span><span>Filter</span><b id="filter-count" hidden></b></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="app-main" tabindex="-1"></main>
+  <div id="compare-tray" class="compare-tray" hidden></div>
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Navigasi utama">
+    <a href="#activity" data-nav="activity"><span data-icon="activity"></span><span>Activity</span></a>
+    <a href="#home" data-nav="home"><span data-icon="home"></span><span>Home</span></a>
+    <a href="#chat" data-nav="chat"><span data-icon="chat"></span><span>Chat</span></a>
+  </nav>
+  <dialog id="dialog" aria-labelledby="dialog-title"><button class="dialog-close icon-button" id="dialog-close" aria-label="Tutup"><span data-icon="close"></span></button><div id="dialog-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

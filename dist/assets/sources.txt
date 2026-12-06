@@ -1,0 +1,10 @@
+food: https://unsplash.com/photos/photo-1516714435131-44d6b64dc6a2
+laundry: https://unsplash.com/photos/photo-1517677208171-0bc6725a3e60
+grocery: https://unsplash.com/photos/photo-1542838132-92c53300491e
+coffee: https://unsplash.com/photos/photo-1501339847302-ac426a4a7cbb
+room: https://unsplash.com/photos/photo-1522771739844-6a9f6d5f14af
+cleaning: https://unsplash.com/photos/photo-1581578731548-c64695cc6952
+study: https://unsplash.com/photos/photo-1455390582262-044cdead277a
+Second home banner: grocery.webp (illustrative photograph referenced above).
+Legacy kosmate-room.webp: generated illustration, built-in imagegen; retained as an unused backup asset.
+kos-eksterior.webp, kamar-cerah.webp, kamar-teduh.webp: foto ilustrasi di dalam mockup bagian 2.4.3, halaman PDF 19–20, dokumen acuan yang diberikan pengguna.
